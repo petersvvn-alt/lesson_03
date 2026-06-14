@@ -25,3 +25,5 @@
 ![alt text](images/image8-3.png)
 12. Скопировал ``/opt/application`` все содержимое ``lesson_03``. Сделал hardlink на файл ``home_works/lesson_03/available/readme.md`` в директории ``/opt/application`` (не получилось); затем сделал symlink на этот же файл и проверил что содержимое файла одинаковое.
 ![alt text](images/image9.png)
+13. Проверил итоговую струтуру ``/opt/application``
+![alt text](images/image10.png)
